@@ -1,0 +1,11 @@
+{
+  "name": "hax-mcp-server",
+  "version": "1.0.0",
+  "description": "HAX MCP Server with Node.js dependencies",
+  "dependencies": {
+    "@haxtheweb/create": "latest"
+  },
+  "scripts": {
+    "postinstall": "npm install -g @haxtheweb/create"
+  }
+}
